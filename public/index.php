@@ -59,7 +59,7 @@ $allCasesPassed = $caseResults !== [] && $passedCases === count($caseResults);
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Практическая работа № 4 — PHP и формы</title>
+    <title>Практическая работа № 4 - PHP и формы</title>
     <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
